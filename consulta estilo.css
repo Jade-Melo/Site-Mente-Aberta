@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0; /* Garante que não haja margens extras no corpo */
+  }
+  
+  header {
+    background-color: #49b89e;
+    color: #fff;
+    padding: 10px 20px;
+    position: fixed; /* Fixa o cabeçalho no topo da janela */
+    width: 100%; /* Ocupa toda a largura */
+    top: 0; /* Fica no topo da janela */
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+  }
+  
+  nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  nav ul li {
+    float: left;
+  }
+  
+  nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  
+  nav ul li a:hover {
+    background-color: #388E7A;
+  }
+  
+  /* Ícone de casa */
+  .fa-home:before {
+    content: "\f015"; 
+    font-family: "Font Awesome 5 Free"; 
+    margin-right: 5px;
+  }
+  
+  .main-content {
+    padding-top: 100px; 
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #B9FFF0;
+    ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.consulta-container {
+    margin-top: 0px;
+    background-color:#6be0c7;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+.consulta-container h2 {
+    color: #28407e;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #28407e;
+}
+
+.input-group input,
+.input-group textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.input-group textarea {
+    resize: vertical;
+}
+
+.input-group input[type="submit"] {
+    background-color: #49b89e;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.input-group input[type="submit"]:hover {
+    background-color: #398f7c;
+}
+
+.consulta{
+  background-color:#49b89e;
+  color:white;
+  padding: 5px;
+  border: #49b89e;
+  border-radius: 4px;
+}

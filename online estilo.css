@@ -1,0 +1,282 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}:root{
+    --cor0:#009999;
+    --cor1:#00bfa8;
+    --cor2:#00cccc;
+    --cor3:#33ffff;
+    --cor4:#99ffff;
+    --cor5:white;  
+    --cor6:#d7e9ed;
+    --cor7:#90e6d3;
+    --cor8:#4cbbad;
+}
+
+body{
+    background-color:var(--cor8);
+    
+}
+
+.Logo{
+    margin: -10px;
+    width: 150px;
+    height: 150px;
+    padding-left: 20px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+header{
+    background-color: var(--cor6);
+    height: 150px;
+    padding:10px;
+    margin: -10px;
+
+    
+}
+
+p{
+    color:var(--cor7);
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 1em;
+} 
+
+.psicologa1{
+    height: 200px;
+    height: 200px;
+}
+
+.psicologa2{
+    height: 200px;
+    height: 200px;
+}
+
+.psicologa3{
+    height: 200px;
+    height: 200px;
+}
+.container{
+  margin: auto;
+  margin-bottom: 20px;
+  display: flex;
+  background-color:var(--cor5);
+  height: 450px;
+  width: 1000px;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: justify;
+
+}
+.menu{
+    font-size: 14pt;
+    margin-right: 70px;
+    margin-top: -100px;
+    text-align: right;
+}
+
+a:hover{
+    color: var(--cor8);
+}
+.frase{
+    display: inline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18pt;
+    color:var(--cor0);
+}
+
+.texto1{
+   color:black;
+   font-size: 17pt;
+   text-align: justify;
+   padding-right: 600px;
+   padding: 10px;
+}
+
+.estrela{
+    padding-right: 260px;
+    margin-top: -65px;
+    color:yellow;
+    text-align: right;
+}
+
+.estrela2{
+    padding-right: 280px;
+    margin-top: -65px;
+    color:yellow;
+    text-align: right;
+}
+.estrela3{
+    padding-right: 330px;
+    margin-top: -65px;
+    color:yellow;
+    text-align: right;
+}
+.numero{
+    font-size: 15pt;
+    padding-left: 10px;
+    text-align: left;
+    color: black;
+}
+
+
+.avaliaçao{
+    color: black;
+}
+
+.especial{
+    font-size: 20pt;
+}
+.button{
+    margin: 10px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: var(--cor6);
+    border-color: var(--cor6);
+    box-shadow: #90e6d3;
+}
+
+.button:hover{
+    background-color:var(--cor7);
+}
+
+.botaoo{
+    margin: 10px;
+    height: 30px;
+    width: 100px;
+    border-radius: 5px;
+    color: #009999;
+    background-color: var(--cor7);
+    border-color: var(--cor8);
+
+}
+#calendar{
+    background-color:var(--cor7);
+    border-radius: 5px;
+    box-shadow: var(--cor7);
+    border-color: var(--cor8);
+    height: 30px;
+    width: 100px;
+}
+
+.estilo{
+    display: flex;
+}
+
+a{
+    color:white;
+    text-decoration: none;
+}
+
+/* Estilos para o Footer */
+.footer {
+    margin-top: 115px;
+    background-color: #28407e; /* Fundo azul escuro */
+    color: #fff; /* Texto branco */
+    padding: 40px 20px;
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-bottom: -10px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.footer-logo {
+    flex: 1;
+    max-width: 300px;
+    margin-bottom: 20px;
+    color:white;
+}
+.logo{
+    color: white;
+}
+
+.footer-logo a {
+    font-size: 2em;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-logo p {
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+.footer-links {
+    flex: 1;
+    max-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-links h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #85a2eb; /* Efeito de hover */
+}
+
+.footer-social {
+    flex: 1;
+    max-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-social h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.5em;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #499750; /* Cor quando o ícone é ativado */
+}
+
+.footer-bottom {
+    background-color: #1d2e4f; /* Cor de fundo mais escura para a parte inferior */
+    padding: 10px 0;
+    font-size: 1.2em;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #ddd;
+}
+
+
