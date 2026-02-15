@@ -1,11 +1,14 @@
-# 🧠 Site de Psicologia
+# 🧠 🌐 Site de Psicologia
 
-> Projeto desenvolvido durante o 1º ano do Curso Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio.  
-> Trabalho em equipe com **6 integrantes** — fui responsável pelo **desenvolvimento front-end e design**, incluindo as telas de **Como Funciona**, **Consulta Online** e **Consulta Presencial**, com calendários interativos em JavaScript.
+## 💻✨ Sobre o Projeto
+WebSite desenvolvido durante o 1º ano do Curso Técnico em Desenvolvimento de Sistemas,<br>
+com foco em autoajuda comportamental ao usuário.  
+O projeto fez parte de um trabalho em equipe com 6 integrantes.<br>
+O site possui design interativo e interface navegável.
 
 ---
 
-## 🛠 Tecnologias e Ferramentas Utilizadas
+## 📌 Tecnologias e Ferramentas Utilizadas
 
 <img 
     align="left" 
@@ -60,51 +63,20 @@
 
 ---
 
-## 📋 Sobre o Projeto
+## Características do Site:
 
-- **Tipo:** Front-end apenas  
-- **Objetivo:** Criar um site informativo de Psicologia com design interativo e navegável  
-- **Aprendizado:** Aplicação prática de HTML, CSS e JavaScript, incluindo desenvolvimento de **calendários dinâmicos** e organização de múltiplas telas  
-
----
-
-## 🖥 Telas do Projeto
-
-- Tela Home  
-- Tela de Ajuda  
-- Tela de Artigos  
-- Tela de Cadastro  
-- Tela de Login  
-- Tela de **Como Funciona** ✅ (feito por mim)  
-- Tela de **Consulta Online e Presencial** ✅ (feito por mim, com calendários JS)  
-- Tela de Informações  
-- Tela de Perfil do Usuário  
-- Tela de Quem Somos  
-- Tela de Suporte  
-- Tela de Termos  
+- **✔️ Categoria:** Front-end (sem back-end) 
+- **🎯 Objetivo:** Criar um site de Psicologia e autoajuda com navegabilidade prática, artigos e design intuitivo.
+- **🧩 Prática:** O site consolidou o uso de hard skills, o uso de HTML, CSS  e JavaScript, fortalecendo o aprendizado em Front-End Simples. 
 
 ---
 
-## 🚀 Funcionalidades
+## 📈 Funcionalidades
 
 - Navegação simples e intuitiva entre as telas  
-- Seções informativas sobre Psicologia  
-- Calendários interativos para consultas online e presenciais  
-- Design moderno e atrativo  
-
----
-
-## 💪 Habilidades Desenvolvidas
-
-### Hard Skills
-- Desenvolvimento de **front-end** com HTML, CSS e JavaScript  
-- Criação de **calendários interativos** usando JavaScript  
-- Design responsivo e usabilidade  
-
-### Soft Skills
-- Trabalho em **equipe** e colaboração  
-- **Gestão de tempo** para entregar funcionalidades  
-- **Comunicação e organização** durante o desenvolvimento  
+- Aba de artigos e informativos sobre Psicologia  
+- Calendários interativos em JavaScript para consultas online e presenciais  
+- Design moderno e atrativo, feito para front-end simples  
 
 
 
